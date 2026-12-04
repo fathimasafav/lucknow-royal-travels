@@ -312,8 +312,8 @@ export const services: Service[] = [
     categoryLabel: "Tour Packages",
     shortDescription: "Tailored luxury Umrah pilgrimage packages and international holiday tours for families and corporate groups.",
     fullDescription: "Comfortable and authentic travel packages including luxury hotel stays near Haram, guided ground transportation, ziyarat tours, and full holiday management.",
-    image: "https://images.unsplash.com/photo-1565552070098-0073a8ad65a0?auto=format&fit=crop&w=800&q=80",
-    iconName: "Compass",
+    image: "/images/services/umrah-visa-kaaba-makkah.webp",
+        iconName: "Compass",
     features: [
       "Customized 5-Star & Budget Umrah Packages",
       "Near-Haram Accommodation in Makkah & Madinah",

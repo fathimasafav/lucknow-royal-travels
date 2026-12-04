@@ -87,8 +87,8 @@ ${message}
                       Direct Helplines
                     </h4>
                     <p className="mt-1 text-xs text-[#6B7280] leading-relaxed font-sans">
-                      +91 22 2371 5000<br />
-                      +91 22 2372 6000
+                      +91 98 0703 3222<br />
+                      +91 73  1116 1999
                     </p>
                   </div>
                 </StaggerItem>
@@ -102,8 +102,8 @@ ${message}
                       Official Email
                     </h4>
                     <p className="mt-1 text-xs text-[#6B7280] leading-relaxed font-sans">
-                      mumbai@royaltravels.com<br />
-                      info@royaltravels.com
+                      royaltravelslucknow@gmail.com<br />
+                      lucknow@royaltravels.com
                     </p>
                   </div>
                 </StaggerItem>
