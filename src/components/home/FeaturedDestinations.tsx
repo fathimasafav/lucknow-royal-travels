@@ -12,32 +12,28 @@ const coreServices = [
     num: "01",
     title: "VISA SERVICES",
     description: "Visa processing and stamping support",
-    image:
-      "https://images.unsplash.com/photo-1586724237569-f3d0c1dee8c6?auto=format&fit=crop&w=1200&q=85",
+    image: "/images/services/saudi-visa-riyadh-skyline.webp",
     link: "/destination#visa",
   },
   {
     num: "02",
     title: "OVERSEAS RECRUITMENT",
     description: "Connecting employers with skilled candidates",
-    image:
-      "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85",
+    image: "/images/services/overseas-recruitment-interview.webp",
     link: "/destination#recruitment",
   },
   {
     num: "03",
     title: "ATTESTATION & EMIGRATION",
     description: "Documentation, attestation and clearance services",
-    image:
-      "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=85",
+    image: "/images/services/attestation-emigration-verification.webp",
     link: "/destination#attestation",
   },
   {
     num: "04",
     title: "AIR TICKETING",
     description: "Domestic and international flight booking services",
-    image:
-      "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&q=85",
+    image: "/images/services/air-ticketing-aircraft-clouds.webp",
     link: "/destination#ticketing",
   },
 ];
