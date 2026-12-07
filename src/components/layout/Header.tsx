@@ -43,7 +43,7 @@ export function Header() {
 
 
         <Image
-          src="/logo/logo-footer.png"
+          src="/logo/hero-logo.png"
           alt="Royal Travels"
           className="text-emerald-950  h-[50px] w-[154px]"
           width={154}
